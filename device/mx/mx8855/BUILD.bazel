@@ -611,7 +611,9 @@ filegroup(
         "//exynos/soc-series/common:eng_build": ["//exynos/soc-series/s-android15:arch/arm64/configs/base_kernel_eng.fragment"],
         "//exynos/soc-series/common:userdebug_build": ["//exynos/soc-series/s-android15:arch/arm64/configs/base_kernel_userdebug.fragment"],
         "//exynos/soc-series/common:user_build": ["//exynos/soc-series/s-android15:arch/arm64/configs/base_kernel_user.fragment"],
-    }),
+    }) + [
+        "arch/arm64/configs/a56x-lineage.fragment",
+    ],
     visibility = [
         "//exynos/device:__subpackages__",
     ],
