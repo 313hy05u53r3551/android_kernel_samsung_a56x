@@ -1,0 +1,11 @@
+# LineageOS bring-up: disable Samsung runtime security enforcement
+# CONFIG_FIVE is not set
+# CONFIG_KNOX_NCM is not set
+# CONFIG_PROCA is not set
+# CONFIG_PROCA_CERTIFICATES_DB is not set
+# CONFIG_PROCA_S_OS is not set
+# CONFIG_SECURITY_DEFEX is not set
+# CONFIG_SECURITY_DEFEX_DTM is not set
+# CONFIG_SECURITY_DEFEX_IMR is not set
+# CONFIG_SECURITY_DEFEX_NOBOOTPART is not set
+# CONFIG_SECURITY_DEFEX_USER is not set
