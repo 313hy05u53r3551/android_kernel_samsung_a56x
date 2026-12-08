@@ -1,0 +1,7 @@
+# nested checkouts supplied by the local manifest
+/external/
+/prebuilts/
+/common-modules/
+/tools/mkbootimg/
+/out/
+/bazel-*
