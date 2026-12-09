@@ -625,3 +625,18 @@ genrule(
     outs = ["gki_sec.fragment"],
     cmd = "cat $(SRCS) > $@",
 )
+# LineageOS: kernel, DTBs, DTBO and module tree only (no Samsung boot-image step).
+copy_to_dist_dir(
+    name = "a56x_lineage_dist",
+    data = [
+        ":mx8855",
+        ":mx8855_dtbo",
+        ":mx8855_modules_install",
+        "//common:kernel_aarch64_modules",
+        "//common:kernel_aarch64/Image",
+        "//common:kernel_aarch64/System.map",
+    ],
+    dist_dir = "out/a56x/dist",
+    flat = True,
+    log = "info",
+)
